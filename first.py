@@ -1,1 +1,1 @@
-print("Hello from  CI Pipeline")
+print("Hello  CI Pipeline")
